@@ -56,3 +56,18 @@ channels:
       - career advice
       - money habits
       - good habit vs bad habit
+
+  documentary:
+    format: long
+    min_subscribers: 1000
+    min_views: 5000
+    min_views_per_hour: 100
+    min_ratio: 1.0
+    min_engagement: 0.01
+    keywords:
+      - documentary
+      - history explained
+      - how it was built
+      - the untold story
+      - engineering documentary
+      - science documentary
