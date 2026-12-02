@@ -1,0 +1,52 @@
+{
+  "channel": "documentary",
+  "generated_utc": "2026-12-02 18:12",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "The HARSH REALITY of Survival | Wildlife Documentary",
+      "channel": "Natural Wildlife",
+      "url": "https://www.youtube.com/watch?v=46R_pzJEZo0",
+      "published_utc": "2026-12-01 01:00",
+      "hours_since_publish": 41.2,
+      "views": 33610,
+      "views_per_hour": 816,
+      "subscribers": 9650,
+      "views_to_subs": 3.48,
+      "engagement": 0.0187,
+      "duration_s": 1789,
+      "score": 10.16,
+      "keyword": "science documentary"
+    },
+    {
+      "title": "I Built My Dream Overland Truck. It Was a Mistake.",
+      "channel": "Nick Jaynes",
+      "url": "https://www.youtube.com/watch?v=o980fqqxk5Q",
+      "published_utc": "2026-12-01 14:00",
+      "hours_since_publish": 28.2,
+      "views": 18266,
+      "views_per_hour": 648,
+      "subscribers": 5810,
+      "views_to_subs": 3.14,
+      "engagement": 0.0205,
+      "duration_s": 720,
+      "score": 8.86,
+      "keyword": "how it was built"
+    },
+    {
+      "title": "ONE Body Language detail everyone missed from Catherine's HEAL documentary",
+      "channel": "The Royal Rogue",
+      "url": "https://www.youtube.com/watch?v=LnbvMoH8Jtg",
+      "published_utc": "2026-11-30 20:54",
+      "hours_since_publish": 45.3,
+      "views": 347336,
+      "views_per_hour": 7667,
+      "subscribers": 228000,
+      "views_to_subs": 1.52,
+      "engagement": 0.0251,
+      "duration_s": 520,
+      "score": 5.92,
+      "keyword": "documentary"
+    }
+  ]
+}
