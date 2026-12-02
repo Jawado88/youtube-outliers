@@ -25,3 +25,34 @@ channels:
       - renovation before and after
       - underground house build
       - AI construction timelapse
+
+  blue-and-red-toons:
+    format: short
+    min_subscribers: 1000
+    min_views: 20000
+    min_views_per_hour: 500
+    min_ratio: 1.0
+    min_engagement: 0.02
+    keywords:
+      - animated comedy shorts
+      - two character animation funny
+      - cartoon skit
+      - funny animation dialogue
+      - animated meme
+      - relatable animation
+
+  orange-tie-logic:
+    format: short
+    min_subscribers: 1000
+    min_views: 20000
+    min_views_per_hour: 500
+    min_ratio: 1.0
+    min_engagement: 0.02
+    keywords:
+      - office humor
+      - boss vs employee
+      - corporate life comedy
+      - work life tips
+      - career advice
+      - money habits
+      - good habit vs bad habit
