@@ -1,0 +1,27 @@
+# Which channels to watch, and which keywords to search for each one.
+# Each keyword costs 100 units of the daily YouTube API quota (10,000 units),
+# so keep the total number of keywords under about 80.
+
+lookback_hours: 48          # only videos published in the last 48 hours
+results_per_keyword: 50     # max videos read per keyword (YouTube limit: 50)
+top_n: 20                   # how many outliers to keep per channel
+
+channels:
+  from-dirt-to-done:
+    format: long            # long = over 3 minutes, short = 3 minutes or less
+    min_subscribers: 1000
+    min_views: 5000
+    min_views_per_hour: 100
+    min_ratio: 1.0          # views / subscribers
+    min_engagement: 0.01    # likes / views
+    keywords:
+      - construction timelapse
+      - house build start to finish
+      - building a house timelapse
+      - tiny house build
+      - cabin build
+      - pool construction
+      - abandoned house restoration
+      - renovation before and after
+      - underground house build
+      - AI construction timelapse

@@ -1,0 +1,36 @@
+name: Daily outliers
+
+on:
+  schedule:
+    - cron: "7 11 * * *"   # every day at 11:07 UTC, before the 13:30 idea task
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  outliers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install requests pyyaml
+
+      - name: Find outliers
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python outliers.py
+
+      - name: Save results
+        run: |
+          git config user.name "outliers-bot"
+          git config user.email "outliers-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Outliers $(date -u +%F)" || echo "No changes"
+          git push
