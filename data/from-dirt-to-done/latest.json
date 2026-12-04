@@ -1,21 +1,36 @@
 {
   "channel": "from-dirt-to-done",
-  "generated_utc": "2026-12-04 15:52",
-  "count": 1,
+  "generated_utc": "2026-12-04 20:47",
+  "count": 2,
   "outliers": [
     {
       "title": "I lost my job — finding clever ways to restore my abandoned house alone",
       "channel": "Lieu Hoang Yen",
       "url": "https://www.youtube.com/watch?v=LqXanA4KWk4",
       "published_utc": "2026-12-03 16:15",
-      "hours_since_publish": 23.6,
-      "views": 19855,
-      "views_per_hour": 841,
-      "subscribers": 1700,
-      "views_to_subs": 11.68,
-      "engagement": 0.0278,
+      "hours_since_publish": 28.5,
+      "views": 22154,
+      "views_per_hour": 776,
+      "subscribers": 1740,
+      "views_to_subs": 12.73,
+      "engagement": 0.0264,
       "duration_s": 3211,
-      "score": 34.22,
+      "score": 36.87,
+      "keyword": "abandoned house restoration"
+    },
+    {
+      "title": "I Returned to My Abandoned Childhood Home and Brought It Back to Life | 1 Year Full Build",
+      "channel": "Rural Journeys TV",
+      "url": "https://www.youtube.com/watch?v=4MboN20h6wo",
+      "published_utc": "2026-12-04 11:07",
+      "hours_since_publish": 9.7,
+      "views": 18628,
+      "views_per_hour": 1925,
+      "subscribers": 6630,
+      "views_to_subs": 2.81,
+      "engagement": 0.0104,
+      "duration_s": 4470,
+      "score": 9.23,
       "keyword": "abandoned house restoration"
     }
   ]
