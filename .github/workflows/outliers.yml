@@ -2,7 +2,7 @@ name: Daily outliers
 
 on:
   schedule:
-    - cron: "7 7 * * *"    # every day at 07:07 UTC, before the 08:31 Shorts task and the 13:30 idea task
+    - cron: "7 7 * * *"    # every day at 07:07 UTC, before the 08:31 Shorts task, the 09:13 UTC news task and the 13:30 idea task
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 
 permissions:

@@ -125,7 +125,7 @@ def score_videos(videos, channels, rules, fmt, now):
 
 def run_channel(name, rules, cfg, key, now):
     fmt = rules.get("format", "long")
-    since = now - timedelta(hours=cfg["lookback_hours"])
+    since = now - timedelta(hours=rules.get("lookback_hours", cfg["lookback_hours"]))
     ids, kw_of = [], {}
     for kw in rules["keywords"]:
         try:

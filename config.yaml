@@ -71,3 +71,23 @@ channels:
       - the untold story
       - engineering documentary
       - science documentary
+
+  news:                     # economy & geopolitics news analysis channel (added 2026-12-04)
+    format: long
+    lookback_hours: 24      # news gets old fast: only the last 24 hours
+    min_subscribers: 1000
+    min_views: 5000
+    min_views_per_hour: 200
+    min_ratio: 0.3          # big news channels have many subscribers, so a lower ratio still means a hit
+    min_engagement: 0.005
+    keywords:
+      - economy news today
+      - stock market news
+      - tariffs explained
+      - oil prices news
+      - federal reserve interest rates
+      - china economy
+      - geopolitics explained
+      - sanctions news
+      - trade war
+      - recession warning
