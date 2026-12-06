@@ -1,0 +1,52 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-06 16:19",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "Building Wooden Log Cabin in Forest 🌲🤯 | Survival House Step by Step\"7\"#facts #amazingfacts",
+      "channel": "Sk shanjid YT",
+      "url": "https://www.youtube.com/watch?v=eq6PFkW8Ra0",
+      "published_utc": "2026-12-05 11:00",
+      "hours_since_publish": 29.3,
+      "views": 436702,
+      "views_per_hour": 14890,
+      "subscribers": 20700,
+      "views_to_subs": 21.1,
+      "engagement": 0.0277,
+      "duration_s": 181,
+      "score": 88.04,
+      "keyword": "building a house timelapse"
+    },
+    {
+      "title": "What It Actually Cost Us To Build Our Off-Grid Cabin in Alaska",
+      "channel": "Home To Alaska",
+      "url": "https://www.youtube.com/watch?v=M_F_7kWP_GU",
+      "published_utc": "2026-12-05 15:00",
+      "hours_since_publish": 25.3,
+      "views": 72157,
+      "views_per_hour": 2850,
+      "subscribers": 37500,
+      "views_to_subs": 1.92,
+      "engagement": 0.0773,
+      "duration_s": 849,
+      "score": 6.65,
+      "keyword": "cabin build"
+    },
+    {
+      "title": "The Cascina Couple Had Everything—Then One Italian Village Changed It All",
+      "channel": "AfterTheCamera",
+      "url": "https://www.youtube.com/watch?v=hP5ZgbqwflQ",
+      "published_utc": "2026-12-05 03:45",
+      "hours_since_publish": 36.6,
+      "views": 9638,
+      "views_per_hour": 264,
+      "subscribers": 5750,
+      "views_to_subs": 1.68,
+      "engagement": 0.0189,
+      "duration_s": 762,
+      "score": 4.08,
+      "keyword": "abandoned house restoration"
+    }
+  ]
+}
