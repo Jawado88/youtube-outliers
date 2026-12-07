@@ -1,0 +1,52 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-07 20:42",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "DIY Construction Science Project - Building a Strong 2-Story Hospital & Garage With Brick and Cement",
+      "channel": "Tiny Fish Science",
+      "url": "https://www.youtube.com/watch?v=7yYfkDKOSCg",
+      "published_utc": "2026-12-06 11:16",
+      "hours_since_publish": 33.4,
+      "views": 48689,
+      "views_per_hour": 1456,
+      "subscribers": 5730,
+      "views_to_subs": 8.5,
+      "engagement": 0.0184,
+      "duration_s": 1325,
+      "score": 26.9,
+      "keyword": "tiny house build"
+    },
+    {
+      "title": "Life in a Cave: Building a Beautiful Pool & Tiling Our Mountain Home",
+      "channel": "Samana.Nomadic",
+      "url": "https://www.youtube.com/watch?v=e-hsiz8PHN0",
+      "published_utc": "2026-12-06 13:00",
+      "hours_since_publish": 31.7,
+      "views": 7177,
+      "views_per_hour": 226,
+      "subscribers": 1900,
+      "views_to_subs": 3.78,
+      "engagement": 0.0203,
+      "duration_s": 3941,
+      "score": 8.97,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Whatever Happened to Telsa Tiny Houses?",
+      "channel": "How Houses Are Made",
+      "url": "https://www.youtube.com/watch?v=NuZRRvES0vQ",
+      "published_utc": "2026-12-06 15:31",
+      "hours_since_publish": 29.2,
+      "views": 7059,
+      "views_per_hour": 242,
+      "subscribers": 6560,
+      "views_to_subs": 1.08,
+      "engagement": 0.0105,
+      "duration_s": 960,
+      "score": 2.58,
+      "keyword": "tiny house build"
+    }
+  ]
+}
