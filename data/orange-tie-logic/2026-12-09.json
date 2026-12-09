@@ -1,0 +1,82 @@
+{
+  "channel": "orange-tie-logic",
+  "generated_utc": "2026-12-09 22:20",
+  "count": 5,
+  "outliers": [
+    {
+      "title": "Every company #youtube #funny #officemove #viral #comedy #trending #office #memehub #shorts",
+      "channel": "IAM_MV03⭐",
+      "url": "https://www.youtube.com/watch?v=ETbfSjrxC3M",
+      "published_utc": "2026-12-08 14:40",
+      "hours_since_publish": 31.7,
+      "views": 30698,
+      "views_per_hour": 969,
+      "subscribers": 1040,
+      "views_to_subs": 29.52,
+      "engagement": 0.0205,
+      "duration_s": 27,
+      "score": 88.28,
+      "keyword": "office humor"
+    },
+    {
+      "title": "Semester nights💥😭 #corporate #corporatelife #funny #itlife #college #relatable #funny #office #fun",
+      "channel": "whoismathi__",
+      "url": "https://www.youtube.com/watch?v=NtqyL2OFhcQ",
+      "published_utc": "2026-12-08 12:24",
+      "hours_since_publish": 33.9,
+      "views": 218339,
+      "views_per_hour": 6434,
+      "subscribers": 19000,
+      "views_to_subs": 11.49,
+      "engagement": 0.0599,
+      "duration_s": 69,
+      "score": 43.77,
+      "keyword": "corporate life comedy"
+    },
+    {
+      "title": "Get a Degree. Get a Job. What If the Plan Stops There? 👀 #viral #motivation #saykee",
+      "channel": "Saykee",
+      "url": "https://www.youtube.com/watch?v=NVCXPAz8BK8",
+      "published_utc": "2026-12-08 16:42",
+      "hours_since_publish": 29.6,
+      "views": 32026,
+      "views_per_hour": 1081,
+      "subscribers": 4840,
+      "views_to_subs": 6.62,
+      "engagement": 0.0586,
+      "duration_s": 78,
+      "score": 20.1,
+      "keyword": "career advice"
+    },
+    {
+      "title": "Kiedy teoria... przegrywa z praktyką #work #career #relatable #satire #careeradvice",
+      "channel": "techpilot",
+      "url": "https://www.youtube.com/watch?v=aHNfMjAV2N0",
+      "published_utc": "2026-12-09 14:45",
+      "hours_since_publish": 7.6,
+      "views": 176602,
+      "views_per_hour": 23269,
+      "subscribers": 131000,
+      "views_to_subs": 1.35,
+      "engagement": 0.0423,
+      "duration_s": 178,
+      "score": 5.89,
+      "keyword": "career advice"
+    },
+    {
+      "title": "Two Weeks Notice #funny #officehumor #officelife",
+      "channel": "On Boys",
+      "url": "https://www.youtube.com/watch?v=Z6R1vAnxjMs",
+      "published_utc": "2026-12-08 22:32",
+      "hours_since_publish": 23.8,
+      "views": 43742,
+      "views_per_hour": 1838,
+      "subscribers": 38900,
+      "views_to_subs": 1.12,
+      "engagement": 0.0658,
+      "duration_s": 76,
+      "score": 3.67,
+      "keyword": "office humor"
+    }
+  ]
+}

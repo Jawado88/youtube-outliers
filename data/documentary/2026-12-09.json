@@ -1,0 +1,52 @@
+{
+  "channel": "documentary",
+  "generated_utc": "2026-12-09 22:20",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "[Documentary] SUPER★DRAGON / Major 2nd Album “STAR” (YouTube edit)",
+      "channel": "SUPER DRAGON OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=_APDkvHV6kQ",
+      "published_utc": "2026-12-09 04:00",
+      "hours_since_publish": 18.3,
+      "views": 34758,
+      "views_per_hour": 1894,
+      "subscribers": 3120,
+      "views_to_subs": 11.14,
+      "engagement": 0.0933,
+      "duration_s": 1743,
+      "score": 36.54,
+      "keyword": "documentary"
+    },
+    {
+      "title": "The Bible’s Forgotten Women: Warriors, Wives and Mothers",
+      "channel": "Ancient Worlds",
+      "url": "https://www.youtube.com/watch?v=kBco_S1NKN0",
+      "published_utc": "2026-12-08 19:00",
+      "hours_since_publish": 27.3,
+      "views": 16402,
+      "views_per_hour": 600,
+      "subscribers": 1620,
+      "views_to_subs": 10.12,
+      "engagement": 0.0108,
+      "duration_s": 2824,
+      "score": 28.2,
+      "keyword": "the untold story"
+    },
+    {
+      "title": "Your Favorite Documentary Feels Fascist. Here’s Why.",
+      "channel": "How Is This Better?",
+      "url": "https://www.youtube.com/watch?v=ExHsYPDoOqs",
+      "published_utc": "2026-12-08 16:32",
+      "hours_since_publish": 29.8,
+      "views": 43671,
+      "views_per_hour": 1466,
+      "subscribers": 9460,
+      "views_to_subs": 4.62,
+      "engagement": 0.019,
+      "duration_s": 1080,
+      "score": 14.63,
+      "keyword": "documentary"
+    }
+  ]
+}

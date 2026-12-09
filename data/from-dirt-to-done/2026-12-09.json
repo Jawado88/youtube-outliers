@@ -1,0 +1,82 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-09 22:20",
+  "count": 5,
+  "outliers": [
+    {
+      "title": "How We Built a Solid Wall for Our Mountain Cave Home",
+      "channel": "Kian nomads",
+      "url": "https://www.youtube.com/watch?v=RrhJpY-0AyE",
+      "published_utc": "2026-12-08 16:30",
+      "hours_since_publish": 29.8,
+      "views": 43538,
+      "views_per_hour": 1459,
+      "subscribers": 3480,
+      "views_to_subs": 12.51,
+      "engagement": 0.0198,
+      "duration_s": 3048,
+      "score": 39.62,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "I Found a Forgotten 3-Wheeled Truck at an Abandoned House… What a Transformation",
+      "channel": "BI'S WORKSHOP",
+      "url": "https://www.youtube.com/watch?v=7a8BDFZ7Zj4",
+      "published_utc": "2026-12-08 11:16",
+      "hours_since_publish": 35.1,
+      "views": 12647,
+      "views_per_hour": 361,
+      "subscribers": 1850,
+      "views_to_subs": 6.84,
+      "engagement": 0.0178,
+      "duration_s": 2882,
+      "score": 17.56,
+      "keyword": "abandoned house restoration"
+    },
+    {
+      "title": "I Spent 5 Years Building This… Model Railroad Timelapse",
+      "channel": "FreestyleMoba",
+      "url": "https://www.youtube.com/watch?v=-XwMy3iENCY",
+      "published_utc": "2026-12-08 16:00",
+      "hours_since_publish": 30.3,
+      "views": 179486,
+      "views_per_hour": 5915,
+      "subscribers": 111000,
+      "views_to_subs": 1.62,
+      "engagement": 0.0161,
+      "duration_s": 3373,
+      "score": 6.1,
+      "keyword": "construction timelapse"
+    },
+    {
+      "title": "hu Eraclea Mare: Aktueller Baufortschritt! Pools, Platz & Weg zum Strand (Drohnenaufnahmen)",
+      "channel": "Jesolo Magazin",
+      "url": "https://www.youtube.com/watch?v=kvDeUa7aYLA",
+      "published_utc": "2026-12-08 09:05",
+      "hours_since_publish": 37.3,
+      "views": 13918,
+      "views_per_hour": 373,
+      "subscribers": 6970,
+      "views_to_subs": 2.0,
+      "engagement": 0.0107,
+      "duration_s": 872,
+      "score": 5.16,
+      "keyword": "pool construction"
+    },
+    {
+      "title": "Shinchan, Nobita & Doraemon Underground House Challenge to Get Rich 😱",
+      "channel": "HamiOp",
+      "url": "https://www.youtube.com/watch?v=vYsp7zNOj9k",
+      "published_utc": "2026-12-09 07:31",
+      "hours_since_publish": 14.8,
+      "views": 37656,
+      "views_per_hour": 2541,
+      "subscribers": 35400,
+      "views_to_subs": 1.06,
+      "engagement": 0.0149,
+      "duration_s": 708,
+      "score": 3.62,
+      "keyword": "underground house build"
+    }
+  ]
+}
