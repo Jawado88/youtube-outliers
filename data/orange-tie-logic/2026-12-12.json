@@ -1,0 +1,52 @@
+{
+  "channel": "orange-tie-logic",
+  "generated_utc": "2026-12-12 00:25",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "Not Everyone Gets Caught | Say My Name - AI Drama Love Series",
+      "channel": "AI.LoveStories TV",
+      "url": "https://www.youtube.com/watch?v=Be5p2wOAHSc",
+      "published_utc": "2026-12-10 13:00",
+      "hours_since_publish": 35.4,
+      "views": 23782,
+      "views_per_hour": 671,
+      "subscribers": 1080,
+      "views_to_subs": 22.02,
+      "engagement": 0.0231,
+      "duration_s": 31,
+      "score": 62.39,
+      "keyword": "office humor"
+    },
+    {
+      "title": "The Biggest Career Opportunity Of The Next Decade |  #nikhilkamath #podcast #youtubeshorts",
+      "channel": "Nikhil Decoded",
+      "url": "https://www.youtube.com/watch?v=dL13CCg2nEE",
+      "published_utc": "2026-12-10 16:52",
+      "hours_since_publish": 31.5,
+      "views": 20937,
+      "views_per_hour": 664,
+      "subscribers": 3680,
+      "views_to_subs": 5.69,
+      "engagement": 0.0275,
+      "duration_s": 35,
+      "score": 16.09,
+      "keyword": "career advice"
+    },
+    {
+      "title": "Late uh late uh🤐 #corporate #corporatelife #funny #friends #latecomer #relatable #itlife #students",
+      "channel": "whoismathi__",
+      "url": "https://www.youtube.com/watch?v=MIX5CjP8FIc",
+      "published_utc": "2026-12-10 11:49",
+      "hours_since_publish": 36.6,
+      "views": 85445,
+      "views_per_hour": 2335,
+      "subscribers": 19700,
+      "views_to_subs": 4.34,
+      "engagement": 0.0559,
+      "duration_s": 73,
+      "score": 14.62,
+      "keyword": "corporate life comedy"
+    }
+  ]
+}
