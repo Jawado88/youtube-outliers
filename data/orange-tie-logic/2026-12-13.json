@@ -1,0 +1,82 @@
+{
+  "channel": "orange-tie-logic",
+  "generated_utc": "2026-12-13 22:46",
+  "count": 5,
+  "outliers": [
+    {
+      "title": "Answering Dumb Questions at a Job Interview",
+      "channel": "Troy Caylak",
+      "url": "https://www.youtube.com/watch?v=uiplu6H2Ces",
+      "published_utc": "2026-12-13 01:18",
+      "hours_since_publish": 21.5,
+      "views": 359751,
+      "views_per_hour": 16756,
+      "subscribers": 45500,
+      "views_to_subs": 7.91,
+      "engagement": 0.047,
+      "duration_s": 35,
+      "score": 33.4,
+      "keyword": "office humor"
+    },
+    {
+      "title": "My Small Talk Always Glitches 🫠 #funny #memes #funnyworkmemes #shorts #relatable #feedshorts #viral",
+      "channel": "Streamlined Insight",
+      "url": "https://www.youtube.com/watch?v=6nDyIf9hEBk",
+      "published_utc": "2026-12-12 11:00",
+      "hours_since_publish": 35.8,
+      "views": 114675,
+      "views_per_hour": 3205,
+      "subscribers": 12600,
+      "views_to_subs": 9.1,
+      "engagement": 0.0377,
+      "duration_s": 10,
+      "score": 31.92,
+      "keyword": "office humor"
+    },
+    {
+      "title": "need manager to make decisions#corporatelife #corporate #officelife #genzhumor #fyp #combosfun #genz",
+      "channel": "Combos | AI Game Maker",
+      "url": "https://www.youtube.com/watch?v=cqdo221aVho",
+      "published_utc": "2026-12-12 17:15",
+      "hours_since_publish": 29.5,
+      "views": 20695,
+      "views_per_hour": 701,
+      "subscribers": 6360,
+      "views_to_subs": 3.25,
+      "engagement": 0.0234,
+      "duration_s": 9,
+      "score": 9.28,
+      "keyword": "office humor"
+    },
+    {
+      "title": "Oh Sweet Summer Intern 😬 #funny #memes #funnyworkmemes #shorts #relatable #feedshorts #viral #comedy",
+      "channel": "Streamlined Insight",
+      "url": "https://www.youtube.com/watch?v=I6-PKrCIemw",
+      "published_utc": "2026-12-12 01:00",
+      "hours_since_publish": 45.8,
+      "views": 33880,
+      "views_per_hour": 740,
+      "subscribers": 12600,
+      "views_to_subs": 2.69,
+      "engagement": 0.0236,
+      "duration_s": 13,
+      "score": 7.73,
+      "keyword": "office humor"
+    },
+    {
+      "title": "My Laugh Was Not Polite 😭 #funny #memes #funnyworkmemes #shorts #relatable #feedshorts #viral",
+      "channel": "Streamlined Insight",
+      "url": "https://www.youtube.com/watch?v=RHYBg9b8EuM",
+      "published_utc": "2026-12-12 13:00",
+      "hours_since_publish": 33.8,
+      "views": 21022,
+      "views_per_hour": 623,
+      "subscribers": 12600,
+      "views_to_subs": 1.67,
+      "engagement": 0.0215,
+      "duration_s": 15,
+      "score": 4.67,
+      "keyword": "office humor"
+    }
+  ]
+}
