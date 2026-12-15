@@ -1,0 +1,82 @@
+{
+  "channel": "documentary",
+  "generated_utc": "2026-12-15 03:31",
+  "count": 5,
+  "outliers": [
+    {
+      "title": "Humanity’s First Contact with an Alien Civilization | Science Fiction Documentary",
+      "channel": "History of the Future",
+      "url": "https://www.youtube.com/watch?v=PSWjz2eNlJc",
+      "published_utc": "2026-12-13 17:30",
+      "hours_since_publish": 34.0,
+      "views": 114260,
+      "views_per_hour": 3360,
+      "subscribers": 20400,
+      "views_to_subs": 5.6,
+      "engagement": 0.0105,
+      "duration_s": 1436,
+      "score": 19.76,
+      "keyword": "documentary"
+    },
+    {
+      "title": "Dirty Cops, Trap Houses & Witch Doctors | The Untold Stories of Redfern | #KellisRAW #storytime",
+      "channel": "Kellis RAW & UNFILTERED",
+      "url": "https://www.youtube.com/watch?v=UlNCcCtTPBc",
+      "published_utc": "2026-12-13 09:35",
+      "hours_since_publish": 41.9,
+      "views": 15659,
+      "views_per_hour": 373,
+      "subscribers": 2210,
+      "views_to_subs": 7.09,
+      "engagement": 0.0151,
+      "duration_s": 2377,
+      "score": 18.31,
+      "keyword": "the untold story"
+    },
+    {
+      "title": "JUSTIN & JESSICA BLAME BRITNEY FOR HIS PROBLEMS! NO COMING BACK FROM THE \"TIMBERLAKE\" DOCUMENTARY!",
+      "channel": "Ashley Briana Eve",
+      "url": "https://www.youtube.com/watch?v=Clp3E2XeqPg",
+      "published_utc": "2026-12-13 15:40",
+      "hours_since_publish": 35.8,
+      "views": 71263,
+      "views_per_hour": 1988,
+      "subscribers": 30100,
+      "views_to_subs": 2.37,
+      "engagement": 0.0217,
+      "duration_s": 1164,
+      "score": 7.81,
+      "keyword": "documentary"
+    },
+    {
+      "title": "4NE1 Gen4 documentary: Behind the scenes of building our newest humanoid robot",
+      "channel": "NEURA Robotics",
+      "url": "https://www.youtube.com/watch?v=EaRZLODHhng",
+      "published_utc": "2026-12-14 09:37",
+      "hours_since_publish": 17.9,
+      "views": 15724,
+      "views_per_hour": 879,
+      "subscribers": 10500,
+      "views_to_subs": 1.5,
+      "engagement": 0.0155,
+      "duration_s": 241,
+      "score": 4.42,
+      "keyword": "engineering documentary"
+    },
+    {
+      "title": "Episode 138 The Untold Story Of Saiyans |",
+      "channel": "Who Black Vegeta",
+      "url": "https://www.youtube.com/watch?v=EKQxVL0FfMo",
+      "published_utc": "2026-12-13 17:28",
+      "hours_since_publish": 34.0,
+      "views": 22953,
+      "views_per_hour": 674,
+      "subscribers": 19400,
+      "views_to_subs": 1.18,
+      "engagement": 0.1719,
+      "duration_s": 1909,
+      "score": 3.35,
+      "keyword": "the untold story"
+    }
+  ]
+}
