@@ -1,0 +1,22 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-16 02:54",
+  "count": 1,
+  "outliers": [
+    {
+      "title": "Zahra's New Home Gets Closer to Completion | Electricity & Pool Construction",
+      "channel": "MsZahra",
+      "url": "https://www.youtube.com/watch?v=J8icWmXFSac",
+      "published_utc": "2026-12-15 11:30",
+      "hours_since_publish": 15.4,
+      "views": 24597,
+      "views_per_hour": 1596,
+      "subscribers": 6380,
+      "views_to_subs": 3.86,
+      "engagement": 0.0203,
+      "duration_s": 5148,
+      "score": 12.36,
+      "keyword": "pool construction"
+    }
+  ]
+}
