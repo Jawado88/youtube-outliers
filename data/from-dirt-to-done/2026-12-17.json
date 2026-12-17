@@ -1,0 +1,52 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-17 14:14",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "A lone woman facing a mountain of rock! Building a courtyard for a cave home in the mountains.",
+      "channel": "Chavil dena",
+      "url": "https://www.youtube.com/watch?v=Yo3rWyOR0Cg",
+      "published_utc": "2026-12-15 14:30",
+      "hours_since_publish": 47.7,
+      "views": 22725,
+      "views_per_hour": 476,
+      "subscribers": 6650,
+      "views_to_subs": 3.42,
+      "engagement": 0.0312,
+      "duration_s": 3324,
+      "score": 9.18,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "We Built a Small Water Pool & Cooked Traditional Village Bread 🔥Old House Renovation Continues",
+      "channel": "Teefoon",
+      "url": "https://www.youtube.com/watch?v=OdsxC4ePbmM",
+      "published_utc": "2026-12-17 03:30",
+      "hours_since_publish": 10.7,
+      "views": 11588,
+      "views_per_hour": 1079,
+      "subscribers": 4200,
+      "views_to_subs": 2.76,
+      "engagement": 0.0368,
+      "duration_s": 3967,
+      "score": 8.38,
+      "keyword": "pool construction"
+    },
+    {
+      "title": "Her Dream House Is Almost Done | Building My Daughter Her Own Kubo – Part 12",
+      "channel": "Slava in the Philippines ",
+      "url": "https://www.youtube.com/watch?v=SsKPSHtZcoI",
+      "published_utc": "2026-12-16 11:00",
+      "hours_since_publish": 27.2,
+      "views": 9110,
+      "views_per_hour": 334,
+      "subscribers": 4580,
+      "views_to_subs": 1.99,
+      "engagement": 0.0514,
+      "duration_s": 2210,
+      "score": 5.05,
+      "keyword": "tiny house build"
+    }
+  ]
+}
