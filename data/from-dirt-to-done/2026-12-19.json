@@ -1,0 +1,52 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-19 13:08",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "🏡🌿 Nomadic Home Building with Ali & His Family ❤️",
+      "channel": "Dria 1405",
+      "url": "https://www.youtube.com/watch?v=Rettr0ZvRxs",
+      "published_utc": "2026-12-17 13:30",
+      "hours_since_publish": 47.6,
+      "views": 11352,
+      "views_per_hour": 238,
+      "subscribers": 1440,
+      "views_to_subs": 7.88,
+      "engagement": 0.0256,
+      "duration_s": 3867,
+      "score": 18.88,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Crazy Tat brought good news about Old Farm: Transforming a mountain cave",
+      "channel": "Family Habib",
+      "url": "https://www.youtube.com/watch?v=qG90BH1D46E",
+      "published_utc": "2026-12-17 15:50",
+      "hours_since_publish": 45.3,
+      "views": 10920,
+      "views_per_hour": 241,
+      "subscribers": 3780,
+      "views_to_subs": 2.89,
+      "engagement": 0.042,
+      "duration_s": 3341,
+      "score": 6.93,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Наша закинута ФЕРМА в ІСПАНІЇ 🇪🇸  робимо ремонт  |  показую як зробили дитячу кімнату  | ДО ПІСЛЯ",
+      "channel": "ARTEMENKOs",
+      "url": "https://www.youtube.com/watch?v=SrjdkkRpJZA",
+      "published_utc": "2026-12-18 07:00",
+      "hours_since_publish": 30.1,
+      "views": 7786,
+      "views_per_hour": 258,
+      "subscribers": 2760,
+      "views_to_subs": 2.82,
+      "engagement": 0.0411,
+      "duration_s": 1422,
+      "score": 6.85,
+      "keyword": "renovation before and after"
+    }
+  ]
+}
