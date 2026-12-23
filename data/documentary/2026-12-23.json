@@ -1,0 +1,52 @@
+{
+  "channel": "documentary",
+  "generated_utc": "2026-12-23 14:49",
+  "count": 3,
+  "outliers": [
+    {
+      "title": "Documentary: The Devilish Daughter-in-Law Who Set Hamid’s and His Stepmother’s Lives Ablaze",
+      "channel": "Hamid Original",
+      "url": "https://www.youtube.com/watch?v=EO4KhJLQaVs",
+      "published_utc": "2026-12-21 17:30",
+      "hours_since_publish": 45.3,
+      "views": 102422,
+      "views_per_hour": 2260,
+      "subscribers": 6540,
+      "views_to_subs": 15.66,
+      "engagement": 0.0152,
+      "duration_s": 4218,
+      "score": 52.56,
+      "keyword": "documentary"
+    },
+    {
+      "title": "The Untold Story Of Sammy Vlogs || Short Conversation With Our Super Hero@sammyvlogs3283 ",
+      "channel": "ARAN NAGA",
+      "url": "https://www.youtube.com/watch?v=bJyROTHBJzQ",
+      "published_utc": "2026-12-22 14:20",
+      "hours_since_publish": 24.5,
+      "views": 51469,
+      "views_per_hour": 2102,
+      "subscribers": 11000,
+      "views_to_subs": 4.68,
+      "engagement": 0.0365,
+      "duration_s": 2291,
+      "score": 15.56,
+      "keyword": "the untold story"
+    },
+    {
+      "title": "Ann Wilson | In My Voice",
+      "channel": "Ann Wilson of Heart",
+      "url": "https://www.youtube.com/watch?v=g7LxVeUV4Hg",
+      "published_utc": "2026-12-22 00:00",
+      "hours_since_publish": 38.8,
+      "views": 138597,
+      "views_per_hour": 3570,
+      "subscribers": 66000,
+      "views_to_subs": 2.1,
+      "engagement": 0.0256,
+      "duration_s": 4634,
+      "score": 7.46,
+      "keyword": "documentary"
+    }
+  ]
+}
