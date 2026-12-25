@@ -1,0 +1,67 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-25 14:41",
+  "count": 4,
+  "outliers": [
+    {
+      "title": "🏡 Building a New Water Pool &Water Heater Platform! 🔨🧱 Delicious Lunch A Special Family Visit! 🍖🍚",
+      "channel": "karon orginal",
+      "url": "https://www.youtube.com/watch?v=DBRBg49sWRQ",
+      "published_utc": "2026-12-24 03:30",
+      "hours_since_publish": 35.2,
+      "views": 139990,
+      "views_per_hour": 3978,
+      "subscribers": 20200,
+      "views_to_subs": 6.93,
+      "engagement": 0.0125,
+      "duration_s": 6375,
+      "score": 24.95,
+      "keyword": "pool construction"
+    },
+    {
+      "title": "I turned a van into a magical tiny house | Van Tour ✨🧚",
+      "channel": "Dagmar Coolen",
+      "url": "https://www.youtube.com/watch?v=pHRYI75vXQ0",
+      "published_utc": "2026-12-24 12:57",
+      "hours_since_publish": 25.7,
+      "views": 13893,
+      "views_per_hour": 540,
+      "subscribers": 2390,
+      "views_to_subs": 5.81,
+      "engagement": 0.0248,
+      "duration_s": 621,
+      "score": 15.93,
+      "keyword": "tiny house build"
+    },
+    {
+      "title": "Building Was Too Expensive, So We Bought a Tiny House at 60",
+      "channel": "Ang & Sporty | Figuring It Out at 60",
+      "url": "https://www.youtube.com/watch?v=3xFmInIWl4Y",
+      "published_utc": "2026-12-23 16:15",
+      "hours_since_publish": 46.4,
+      "views": 10346,
+      "views_per_hour": 223,
+      "subscribers": 3190,
+      "views_to_subs": 3.24,
+      "engagement": 0.0234,
+      "duration_s": 300,
+      "score": 7.68,
+      "keyword": "tiny house build"
+    },
+    {
+      "title": "I Turned a $1,025 U-Haul Into a $3,800 Tiny Home | Full Tour",
+      "channel": "RoamingRigNomad",
+      "url": "https://www.youtube.com/watch?v=pS0t-x7PX_I",
+      "published_utc": "2026-12-24 00:38",
+      "hours_since_publish": 38.1,
+      "views": 17794,
+      "views_per_hour": 467,
+      "subscribers": 7570,
+      "views_to_subs": 2.35,
+      "engagement": 0.0123,
+      "duration_s": 278,
+      "score": 6.3,
+      "keyword": "tiny house build"
+    }
+  ]
+}
