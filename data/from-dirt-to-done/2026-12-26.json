@@ -1,0 +1,37 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-26 14:06",
+  "count": 2,
+  "outliers": [
+    {
+      "title": "🏔️Life in a Cave: 🧱🌼 Building Stairs and Decorating Them with Colorful Flowers 🌷🌺",
+      "channel": "KARON Original",
+      "url": "https://www.youtube.com/watch?v=dYRXAXMUhFo",
+      "published_utc": "2026-12-25 03:30",
+      "hours_since_publish": 34.6,
+      "views": 80636,
+      "views_per_hour": 2331,
+      "subscribers": 22400,
+      "views_to_subs": 3.6,
+      "engagement": 0.019,
+      "duration_s": 5281,
+      "score": 12.13,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Building a Covered Deck for a Tiny House, but I Can't Bury the Posts",
+      "channel": "Arete Mountain Life",
+      "url": "https://www.youtube.com/watch?v=Am2gDn0Ym_M",
+      "published_utc": "2026-12-25 22:00",
+      "hours_since_publish": 16.1,
+      "views": 8392,
+      "views_per_hour": 521,
+      "subscribers": 3650,
+      "views_to_subs": 2.3,
+      "engagement": 0.0172,
+      "duration_s": 1343,
+      "score": 6.27,
+      "keyword": "tiny house build"
+    }
+  ]
+}
