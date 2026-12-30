@@ -1,0 +1,37 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2026-12-30 15:00",
+  "count": 2,
+  "outliers": [
+    {
+      "title": "YARD CLEAN UP / Phase 1 - First Bite of the Elephant! #homerestoration #abandonedhouse #familyhome",
+      "channel": "Restoring Home",
+      "url": "https://www.youtube.com/watch?v=CvRlMrNfNzg",
+      "published_utc": "2026-12-28 22:00",
+      "hours_since_publish": 41.0,
+      "views": 22019,
+      "views_per_hour": 537,
+      "subscribers": 3630,
+      "views_to_subs": 6.07,
+      "engagement": 0.0706,
+      "duration_s": 1863,
+      "score": 16.61,
+      "keyword": "abandoned house restoration"
+    },
+    {
+      "title": "From Building a Beautiful Pool to Traditional Cooking | Zahra’s Nomadic Family Life 🏔️🍳",
+      "channel": "MsZahra",
+      "url": "https://www.youtube.com/watch?v=P2FnFFiWHg4",
+      "published_utc": "2026-12-29 11:30",
+      "hours_since_publish": 27.5,
+      "views": 28949,
+      "views_per_hour": 1053,
+      "subscribers": 6690,
+      "views_to_subs": 4.33,
+      "engagement": 0.0205,
+      "duration_s": 6954,
+      "score": 13.1,
+      "keyword": "pool construction"
+    }
+  ]
+}
