@@ -1,0 +1,67 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2027-01-01 15:46",
+  "count": 4,
+  "outliers": [
+    {
+      "title": "Inside Our Cave Home: Building Support Walls for Our Platform!",
+      "channel": "Mr. Seifali",
+      "url": "https://www.youtube.com/watch?v=2jtYdwJrJwc",
+      "published_utc": "2026-12-30 23:30",
+      "hours_since_publish": 40.3,
+      "views": 7611,
+      "views_per_hour": 189,
+      "subscribers": 1110,
+      "views_to_subs": 6.86,
+      "engagement": 0.0281,
+      "duration_s": 2149,
+      "score": 15.76,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Equipping the Gharb with Water Supply and Bathroom Facilities",
+      "channel": "Mr. Habib",
+      "url": "https://www.youtube.com/watch?v=PyXBYxyDzjE",
+      "published_utc": "2026-12-31 23:30",
+      "hours_since_publish": 16.3,
+      "views": 9412,
+      "views_per_hour": 578,
+      "subscribers": 2680,
+      "views_to_subs": 3.51,
+      "engagement": 0.0299,
+      "duration_s": 4191,
+      "score": 9.73,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Hardest part restoring abandoned mountain farm so far",
+      "channel": "Pedro Daniel",
+      "url": "https://www.youtube.com/watch?v=lyMPWZbgQpk",
+      "published_utc": "2026-12-31 09:09",
+      "hours_since_publish": 30.6,
+      "views": 16110,
+      "views_per_hour": 526,
+      "subscribers": 9680,
+      "views_to_subs": 1.66,
+      "engagement": 0.0813,
+      "duration_s": 3302,
+      "score": 4.54,
+      "keyword": "abandoned house restoration"
+    },
+    {
+      "title": "I Built a Tiny Camper in a 5×8 Cargo Trailer — Full Tour",
+      "channel": "Heartland Field Notes",
+      "url": "https://www.youtube.com/watch?v=h0LpMOe6xJY",
+      "published_utc": "2026-12-31 12:30",
+      "hours_since_publish": 27.3,
+      "views": 19166,
+      "views_per_hour": 703,
+      "subscribers": 14900,
+      "views_to_subs": 1.29,
+      "engagement": 0.0125,
+      "duration_s": 778,
+      "score": 3.67,
+      "keyword": "tiny house build"
+    }
+  ]
+}
