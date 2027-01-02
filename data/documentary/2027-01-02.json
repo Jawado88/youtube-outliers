@@ -1,0 +1,67 @@
+{
+  "channel": "documentary",
+  "generated_utc": "2027-01-02 14:24",
+  "count": 4,
+  "outliers": [
+    {
+      "title": "How the Twin Towers Were Built (3D Animation)",
+      "channel": "Simply Engineered",
+      "url": "https://www.youtube.com/watch?v=V5juoOwiwiM",
+      "published_utc": "2027-01-01 10:43",
+      "hours_since_publish": 27.7,
+      "views": 52106,
+      "views_per_hour": 1882,
+      "subscribers": 3470,
+      "views_to_subs": 15.02,
+      "engagement": 0.0104,
+      "duration_s": 1221,
+      "score": 49.21,
+      "keyword": "how it was built"
+    },
+    {
+      "title": "The Untold Story of Pamban Bridge",
+      "channel": "RGK Explained",
+      "url": "https://www.youtube.com/watch?v=rBDwU9dotC8",
+      "published_utc": "2027-01-01 14:07",
+      "hours_since_publish": 24.3,
+      "views": 40225,
+      "views_per_hour": 1657,
+      "subscribers": 3620,
+      "views_to_subs": 11.11,
+      "engagement": 0.0115,
+      "duration_s": 730,
+      "score": 35.8,
+      "keyword": "the untold story"
+    },
+    {
+      "title": "WILD OGOOUÉ | Why Two Leopards Jumped the Wrong Silverback | Wildlife Documentary",
+      "channel": "Frozen Ripple",
+      "url": "https://www.youtube.com/watch?v=AV8W2oS9omg",
+      "published_utc": "2027-01-01 23:08",
+      "hours_since_publish": 15.3,
+      "views": 29259,
+      "views_per_hour": 1918,
+      "subscribers": 6050,
+      "views_to_subs": 4.84,
+      "engagement": 0.041,
+      "duration_s": 1808,
+      "score": 15.89,
+      "keyword": "documentary"
+    },
+    {
+      "title": "The Weight of Being Caitlin Clark | WNBA Documentary",
+      "channel": "The Final Take",
+      "url": "https://www.youtube.com/watch?v=O-Oug5uZgpw",
+      "published_utc": "2027-01-01 02:00",
+      "hours_since_publish": 36.4,
+      "views": 33244,
+      "views_per_hour": 913,
+      "subscribers": 9160,
+      "views_to_subs": 3.63,
+      "engagement": 0.0194,
+      "duration_s": 2221,
+      "score": 10.76,
+      "keyword": "documentary"
+    }
+  ]
+}

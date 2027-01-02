@@ -1,0 +1,67 @@
+{
+  "channel": "from-dirt-to-done",
+  "generated_utc": "2027-01-02 14:24",
+  "count": 4,
+  "outliers": [
+    {
+      "title": "Equipping the Gharb with Water Supply and Bathroom Facilities",
+      "channel": "Mr. Habib",
+      "url": "https://www.youtube.com/watch?v=PyXBYxyDzjE",
+      "published_utc": "2026-12-31 23:30",
+      "hours_since_publish": 38.9,
+      "views": 15680,
+      "views_per_hour": 403,
+      "subscribers": 2680,
+      "views_to_subs": 5.85,
+      "engagement": 0.0227,
+      "duration_s": 4191,
+      "score": 15.31,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Reza refused to give in to the cave ownerHe decided to build anindependent house forZahra andSomayeh",
+      "channel": "Roz",
+      "url": "https://www.youtube.com/watch?v=HPvFve0DRV8",
+      "published_utc": "2027-01-01 12:30",
+      "hours_since_publish": 25.9,
+      "views": 32553,
+      "views_per_hour": 1257,
+      "subscribers": 7350,
+      "views_to_subs": 4.43,
+      "engagement": 0.0217,
+      "duration_s": 3972,
+      "score": 13.74,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "24 Hours in a Secret HOUSE",
+      "channel": "JC Core",
+      "url": "https://www.youtube.com/watch?v=OUJTCipXkag",
+      "published_utc": "2026-12-31 14:50",
+      "hours_since_publish": 47.6,
+      "views": 5985,
+      "views_per_hour": 126,
+      "subscribers": 2150,
+      "views_to_subs": 2.78,
+      "engagement": 0.0321,
+      "duration_s": 1169,
+      "score": 5.94,
+      "keyword": "underground house build"
+    },
+    {
+      "title": "Friends Renovate a 200-Year-Old Stone House: From Ruin to Roof - 2 years timelapse",
+      "channel": "Salgueiro",
+      "url": "https://www.youtube.com/watch?v=ZzWako-pH-M",
+      "published_utc": "2027-01-01 17:47",
+      "hours_since_publish": 20.6,
+      "views": 26111,
+      "views_per_hour": 1267,
+      "subscribers": 21900,
+      "views_to_subs": 1.19,
+      "engagement": 0.035,
+      "duration_s": 1941,
+      "score": 3.7,
+      "keyword": "abandoned house restoration"
+    }
+  ]
+}
